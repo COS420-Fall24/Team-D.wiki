@@ -1,3 +1,18 @@
+# 10/7/24 Meeting Notes
+## Attendance
+- Caitlin
+- Clara
+- Grace
+- Tess 
+
+## Notes
+Discussed the template of the sprint review to fill out for Tuesday's meeting/after Tuesday's meeting.  
+Discussed who's quality checking for who  
+- Grace for Caitlin
+- Tess for Grace
+- Caitlin for Clara
+- Clara for Tess
+
 # 10/6/24 Meeting Notes
 ## Attendance
 - Caitlin
