@@ -6,7 +6,7 @@ On our Wiki page, you will find policies, meeting agendas, and meeting notes via
 ## Meeting Schedule
 |Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|
 |------|------|-------|---------|--------|------|--------|
-||3:10-3:25 pm|4:50-5:35 pm||4:50-5:35 pm||5:00-5:15 pm|
+||5:00-5:15 pm|4:50-5:35 pm||4:50-5:35 pm||5:00-5:15 pm|
 |Overflow||Overflow||Overflow|||
 |5:00-7:00 pm||5:40-6:10 pm||5:40-6:10 pm|||
 
