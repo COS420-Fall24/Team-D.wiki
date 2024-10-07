@@ -1,4 +1,3 @@
-# Policies
 ## Communication Policy
 Team members are expected to be checking the Discord chat no less than twice a day. Members should respond as soon as they get the chance. The day of an assignment deadline, team members are expected to respond more quickly and often until the assignment is passed in.
 
