@@ -61,20 +61,20 @@ Created a new problem statement to reflect on feedback
 Meet to Discuss Deliverable 1 (Due Next Wednesday 10/9/24)
 
 
-#10/21/24 meeting notes:
-##Attendance
+# 10/21/24 meeting notes:
+## Attendance
 - caitlin, clara, grace
-##Discussion
+## Discussion
 - reviewed mockups and finalized final mockup 
 - update: caitlin and clara are now co-PMs
 - discussed next meeting
 - D2 deadline moved to tomorrow
 
 
-#10/22/24
-##Attendance
+# 10/22/24
+## Attendance
 - Everyone
-##Discussion
+## Discussion
 - everyone works on their tasks
 - collaborate & feedback on tasks
 - work on coding
